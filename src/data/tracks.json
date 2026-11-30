@@ -20,7 +20,7 @@
     },
     {
       "slug": "live-from-the-stew-7-15-26",
-      "title": "DLZ Live 7/15/26",
+      "title": "DLZ Live 7/15/26 - Reasonable Rebelz",
       "artist": "Dinosaur Warlordz",
       "year": 2026,
       "cover": "https://archive.org/download/DLZ2026-07-15.DLZ2026-07-15/REASONABLE%20REBELZ-%20july%2015%202026%20DLZ.png",
@@ -38,7 +38,7 @@
     },
     {
       "slug": "dlz-live-5-10-24",
-      "title": "DLZ Live 5/10/24",
+      "title": "DLZ Live 5/10/24 - Red Toad",
       "artist": "Dinosaur Warlordz",
       "year": 2024,
       "cover": "https://archive.org/download/DLZ2026-07-15.DLZ2026-07-15/REASONABLE%20REBELZ-%20july%2015%202026%20DLZ.png",
@@ -76,9 +76,9 @@
     },
     {
       "id": "reasonable-rebelz",
-      "title": "Reasonable Rebelz",
+      "title": "DLZ Live 7/15/26 - Reasonable Rebelz",
       "artist": "Dinosaur Warlordz",
-      "album": "DLZ Live 7/15/26",
+      "album": "DLZ Live 7/15/26 - Reasonable Rebelz",
       "albumSlug": "live-from-the-stew-7-15-26",
       "year": 2026,
       "date": "2026-07-15",
@@ -106,9 +106,9 @@
     },
     {
       "id": "dlz-live-5-10-24",
-      "title": "DLZ Live 5/10/24",
+      "title": "DLZ Live 5/10/24 - Red Toad",
       "artist": "Dinosaur Warlordz",
-      "album": "DLZ Live 5/10/24",
+      "album": "DLZ Live 5/10/24 - Red Toad",
       "albumSlug": "dlz-live-5-10-24",
       "year": 2024,
       "date": "2024-05-10",
