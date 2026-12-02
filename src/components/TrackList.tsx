@@ -31,7 +31,7 @@ export default function TrackList({ tracks }: { tracks: Track[] }) {
             className={`flex items-center gap-3 px-3 py-3 rounded group hover:bg-zinc-800/50 transition-colors ${isActive ? 'bg-zinc-800/30' : ''}`}
           >
             {/* Track number / play indicator */}
-            <div className="w-6 flex-shrink-0 flex items-center justify-center">
+            <div className="w-8 flex-shrink-0 flex items-center justify-center">
               <button
                 onClick={() => handlePlay(track)}
                 className="text-zinc-500 hover:text-white transition-colors"
@@ -43,11 +43,11 @@ export default function TrackList({ tracks }: { tracks: Track[] }) {
                   </svg>
                 ) : (
                   <>
-                    <span className={`text-xs tabular-nums group-hover:hidden ${isActive ? 'hidden' : 'block'}`}>
+                    <span className={`text-xs tabular-nums hidden sm:group-hover:hidden ${isActive ? 'hidden' : 'sm:block'}`}>
                       {i + 1}
                     </span>
                     <svg
-                      className={`w-4 h-4 ${isActive ? 'block' : 'hidden group-hover:block'}`}
+                      className={`w-4 h-4 ${isActive ? 'block' : 'block sm:hidden sm:group-hover:block'}`}
                       fill="currentColor"
                       viewBox="0 0 24 24"
                     >
@@ -99,7 +99,7 @@ export default function TrackList({ tracks }: { tracks: Track[] }) {
               href={track.file}
               download
               onClick={(e) => e.stopPropagation()}
-              className="flex-shrink-0 text-zinc-600 hover:text-white transition-colors opacity-0 group-hover:opacity-100"
+              className="flex-shrink-0 text-zinc-600 hover:text-white transition-colors opacity-100 sm:opacity-0 sm:group-hover:opacity-100"
               title={`Download ${track.title}`}
             >
               <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
